@@ -1,19 +1,19 @@
 {
-  "asOf": "2026-11-30",
-  "returnDate": "2026-11-30",
-  "generatedAt": "2026-11-30T09:26:18-05:00",
+  "asOf": "2026-12-01",
+  "returnDate": "2026-12-01",
+  "generatedAt": "2026-12-01T14:36:42-05:00",
   "summary": {
     "anchorWeight": 0.2499999999999999,
     "futureWeight": 0.0,
     "cashWeight": 0.7500000000000001,
     "activeCashWeight": 0.7500000000000001,
-    "universeScanned": 5578,
-    "financialReviewed": 203,
-    "financialComplete": 203,
-    "anchorEligible": 14
+    "universeScanned": 5573,
+    "financialReviewed": 204,
+    "financialComplete": 204,
+    "anchorEligible": 15
   },
-  "activeAsOf": "2026-11-27",
-  "distributionAsOf": "2026-11-27",
+  "activeAsOf": "2026-11-30",
+  "distributionAsOf": "2026-11-30",
   "holdings": [
     {
       "code": "000651.SZ",
@@ -23,14 +23,14 @@
       "theme": "稳定现金流",
       "industry": "家用电器",
       "weight": 0.025,
-      "price": 40.0,
-      "dailyReturn": -0.006458022851465461,
+      "price": 40.12,
+      "dailyReturn": 0.0029999999999998916,
       "reason": "上一交易日已公布仓位",
       "moatReviewConfirmed": false,
       "humanMoatConfirmed": false,
       "distribution": {
-        "skewness": -0.16138796570060704,
-        "excessKurtosis": 4.7549973458607235,
+        "skewness": -0.17321151289439157,
+        "excessKurtosis": 4.805522103509,
         "skewLabel": "近对称分布",
         "kurtosisLabel": "高厚尾跳跃型",
         "observations": 252
@@ -75,7 +75,7 @@
         "radar": {
           "pendingAlertCount": 2,
           "highAlertCount": 0,
-          "latestAlertDate": "2026-11-30",
+          "latestAlertDate": "2026-12-01",
           "latestAlertTitle": "护城河定期复核已于 2026-10-31 到期",
           "latestAlertSource": "REVIEW_CALENDAR"
         }
@@ -88,7 +88,7 @@
           "earningsMultiplier": 1.1,
           "terminalValueShare": 0.7955512515886384,
           "valuePerShare": 147.45059682576564,
-          "marginOfSafety": 2.686264920644141
+          "marginOfSafety": 2.6752392030350363
         },
         "optimistic": {
           "discountRate": 0.09,
@@ -97,7 +97,7 @@
           "earningsMultiplier": 1.05,
           "terminalValueShare": 0.7491645686751456,
           "valuePerShare": 109.80003832475822,
-          "marginOfSafety": 1.7450009581189554
+          "marginOfSafety": 1.7367905863598758
         },
         "base": {
           "discountRate": 0.1,
@@ -106,7 +106,7 @@
           "earningsMultiplier": 1.0,
           "terminalValueShare": 0.7046832515657075,
           "valuePerShare": 85.20559522633499,
-          "marginOfSafety": 1.130139880658375
+          "marginOfSafety": 1.1237685749335742
         },
         "cautious": {
           "discountRate": 0.11,
@@ -115,7 +115,7 @@
           "earningsMultiplier": 0.9,
           "terminalValueShare": 0.6503538413800464,
           "valuePerShare": 61.08424036058996,
-          "marginOfSafety": 0.527106009014749
+          "marginOfSafety": 0.5225383938332493
         },
         "very_pessimistic": {
           "discountRate": 0.12,
@@ -124,7 +124,7 @@
           "earningsMultiplier": 0.8,
           "terminalValueShare": 0.5800460207811095,
           "valuePerShare": 42.10593292474707,
-          "marginOfSafety": 0.0526483231186767
+          "marginOfSafety": 0.0494998236477337
         }
       },
       "metrics": {
@@ -185,9 +185,9 @@
         ],
         "disclaimer": "这是模型辅助研究，不是自动买卖信号；公开机构参考待补充，当前以渠道、现金转化和多元化回报供人工判断。",
         "disclaimerEn": "This is a model research aid, not an automatic trading signal; institution references are pending, so human review should focus on channels, cash conversion and diversification returns.",
-        "currentPrice": 40.0,
+        "currentPrice": 40.12,
         "baseDcfValuePerShare": 85.20559522633499,
-        "baseDcfMargin": 1.130139880658375,
+        "baseDcfMargin": 1.1237685749335742,
         "optimisticDcfValuePerShare": 109.80003832475822,
         "institutionReferencePrice": 54.1,
         "institutionReferenceAboveOptimistic": false,
@@ -202,14 +202,14 @@
       "theme": "稳定现金流",
       "industry": "建筑材料",
       "weight": 0.1,
-      "price": 14.91,
-      "dailyReturn": -0.0026755852842809125,
+      "price": 15.42,
+      "dailyReturn": 0.03420523138832987,
       "reason": "上一交易日已公布仓位",
       "moatReviewConfirmed": false,
       "humanMoatConfirmed": false,
       "distribution": {
-        "skewness": 0.036628361950721784,
-        "excessKurtosis": 1.3750126053244447,
+        "skewness": 0.028315784040020456,
+        "excessKurtosis": 1.3257479676691721,
         "skewLabel": "近对称分布",
         "kurtosisLabel": "厚尾波动型",
         "observations": 252
@@ -254,7 +254,7 @@
         "radar": {
           "pendingAlertCount": 3,
           "highAlertCount": 0,
-          "latestAlertDate": "2026-11-30",
+          "latestAlertDate": "2026-12-01",
           "latestAlertTitle": "护城河定期复核已于 2026-10-31 到期",
           "latestAlertSource": "REVIEW_CALENDAR"
         }
@@ -267,7 +267,7 @@
           "earningsMultiplier": 1.1,
           "terminalValueShare": 0.7955512515886383,
           "valuePerShare": 50.61146543628283,
-          "marginOfSafety": 2.3944644826480768
+          "marginOfSafety": 2.2821962020935684
         },
         "optimistic": {
           "discountRate": 0.09,
@@ -276,7 +276,7 @@
           "earningsMultiplier": 1.05,
           "terminalValueShare": 0.7491645686751457,
           "valuePerShare": 37.40461894597544,
-          "marginOfSafety": 1.508693423606669
+          "marginOfSafety": 1.425721073020456
         },
         "base": {
           "discountRate": 0.1,
@@ -285,7 +285,7 @@
           "earningsMultiplier": 1.0,
           "terminalValueShare": 0.7046832515657075,
           "valuePerShare": 28.777521568209185,
-          "marginOfSafety": 0.9300819294573563
+          "marginOfSafety": 0.8662465349033195
         },
         "cautious": {
           "discountRate": 0.11,
@@ -294,7 +294,7 @@
           "earningsMultiplier": 0.9,
           "terminalValueShare": 0.6503538413800464,
           "valuePerShare": 20.31637136132448,
-          "marginOfSafety": 0.3626003595791065
+          "marginOfSafety": 0.3175338107214318
         },
         "very_pessimistic": {
           "discountRate": 0.12,
@@ -303,12 +303,12 @@
           "earningsMultiplier": 0.8,
           "terminalValueShare": 0.5800460207811095,
           "valuePerShare": 13.65926976894492,
-          "marginOfSafety": -0.0838853273678793
+          "marginOfSafety": -0.1141848398868405
         }
       },
       "metrics": {
-        "股息率": "5.8%",
-        "所有者收益率": "13.6%",
+        "股息率": "5.6%",
+        "所有者收益率": "13.1%",
         "三年ROE": "14.2%",
         "护城河代理分": "67.6"
       },
@@ -364,9 +364,9 @@
         ],
         "disclaimer": "这是模型辅助研究，不是自动买卖信号；北新建材的高DCF安全边际不能替代人工判断房地产周期风险。",
         "disclaimerEn": "This is a model research aid, not an automatic trading signal; BNBM's wide DCF margin cannot replace human judgment on property-cycle risk.",
-        "currentPrice": 14.91,
+        "currentPrice": 15.42,
         "baseDcfValuePerShare": 28.777521568209185,
-        "baseDcfMargin": 0.9300819294573563,
+        "baseDcfMargin": 0.8662465349033195,
         "optimisticDcfValuePerShare": 37.40461894597544,
         "institutionReferencePrice": 30.6,
         "institutionReferenceAboveOptimistic": false,
@@ -381,15 +381,15 @@
       "theme": "稳定现金流",
       "industry": "医药生物",
       "weight": 0.0499999999999999,
-      "price": 178.5,
-      "dailyReturn": -0.019230769230769273,
+      "price": 178.68,
+      "dailyReturn": 0.0010084033613446675,
       "reason": "上一交易日已公布仓位",
       "moatReviewConfirmed": false,
       "humanMoatConfirmed": false,
       "distribution": {
-        "skewness": 0.5052564544656634,
-        "excessKurtosis": 0.07981201451030229,
-        "skewLabel": "右尾机会型",
+        "skewness": 0.49991735853250663,
+        "excessKurtosis": 0.07999841305526534,
+        "skewLabel": "近对称分布",
         "kurtosisLabel": "常态尾部",
         "observations": 252
       },
@@ -433,7 +433,7 @@
         "radar": {
           "pendingAlertCount": 1,
           "highAlertCount": 0,
-          "latestAlertDate": "2026-11-30",
+          "latestAlertDate": "2026-12-01",
           "latestAlertTitle": "护城河定期复核已于 2026-10-31 到期",
           "latestAlertSource": "REVIEW_CALENDAR"
         }
@@ -446,7 +446,7 @@
           "earningsMultiplier": 1.1,
           "terminalValueShare": 0.7955512515886383,
           "valuePerShare": 249.07636241789223,
-          "marginOfSafety": 0.395385783853738
+          "marginOfSafety": 0.393980089645692
         },
         "optimistic": {
           "discountRate": 0.09,
@@ -455,7 +455,7 @@
           "earningsMultiplier": 1.05,
           "terminalValueShare": 0.7491645686751457,
           "valuePerShare": 187.24603435441713,
-          "marginOfSafety": 0.0489973913412724
+          "marginOfSafety": 0.0479406444728964
         },
         "base": {
           "discountRate": 0.1,
@@ -464,7 +464,7 @@
           "earningsMultiplier": 1.0,
           "terminalValueShare": 0.7046832515657074,
           "valuePerShare": 146.85666044185507,
-          "marginOfSafety": -0.1772736109699996
+          "marginOfSafety": -0.1781024152571353
         },
         "cautious": {
           "discountRate": 0.11,
@@ -473,7 +473,7 @@
           "earningsMultiplier": 0.9,
           "terminalValueShare": 0.6503538413800465,
           "valuePerShare": 107.24419932405752,
-          "marginOfSafety": -0.3991921606495376
+          "marginOfSafety": -0.399797406961845
         },
         "very_pessimistic": {
           "discountRate": 0.12,
@@ -482,7 +482,7 @@
           "earningsMultiplier": 0.8,
           "terminalValueShare": 0.5800460207811095,
           "valuePerShare": 76.07773004535457,
-          "marginOfSafety": -0.5737942294377896
+          "marginOfSafety": -0.5742235838070597
         }
       },
       "metrics": {
@@ -543,9 +543,9 @@
         ],
         "disclaimer": "这是模型辅助研究，不是自动买卖信号；公开机构参考待补充，当前以装机、续购、海外合规和现金流供人工判断。",
         "disclaimerEn": "This is a model research aid, not an automatic trading signal; institution references are pending, so human review should focus on installations, renewals, overseas compliance and cash flow.",
-        "currentPrice": 178.5,
+        "currentPrice": 178.68,
         "baseDcfValuePerShare": 146.85666044185507,
-        "baseDcfMargin": -0.1772736109699996,
+        "baseDcfMargin": -0.1781024152571353,
         "optimisticDcfValuePerShare": 187.24603435441713,
         "institutionReferencePrice": 213.0,
         "institutionReferenceAboveOptimistic": true,
@@ -560,14 +560,14 @@
       "theme": "稳定现金流",
       "industry": "家用电器",
       "weight": 0.025,
-      "price": 21.9,
-      "dailyReturn": -0.006802721088435493,
+      "price": 21.88,
+      "dailyReturn": -0.0009132420091324533,
       "reason": "上一交易日已公布仓位",
       "moatReviewConfirmed": false,
       "humanMoatConfirmed": false,
       "distribution": {
-        "skewness": 0.3167517354471459,
-        "excessKurtosis": 1.7333263285036162,
+        "skewness": 0.3105594409031527,
+        "excessKurtosis": 1.7555869292016038,
         "skewLabel": "近对称分布",
         "kurtosisLabel": "厚尾波动型",
         "observations": 252
@@ -616,7 +616,7 @@
           "earningsMultiplier": 1.1,
           "terminalValueShare": 0.7955512515886384,
           "valuePerShare": 48.85215824856872,
-          "marginOfSafety": 1.2306921574688916
+          "marginOfSafety": 1.2327311813788264
         },
         "optimistic": {
           "discountRate": 0.09,
@@ -625,7 +625,7 @@
           "earningsMultiplier": 1.05,
           "terminalValueShare": 0.7491645686751457,
           "valuePerShare": 36.17030099591678,
-          "marginOfSafety": 0.651611917621771
+          "marginOfSafety": 0.6531216177292862
         },
         "base": {
           "discountRate": 0.1,
@@ -634,7 +634,7 @@
           "earningsMultiplier": 1.0,
           "terminalValueShare": 0.7046832515657074,
           "valuePerShare": 27.88614190238491,
-          "marginOfSafety": 0.2733398128942883
+          "marginOfSafety": 0.2745037432534236
         },
         "cautious": {
           "discountRate": 0.11,
@@ -643,7 +643,7 @@
           "earningsMultiplier": 0.9,
           "terminalValueShare": 0.6503538413800465,
           "valuePerShare": 19.761333364956325,
-          "marginOfSafety": -0.0976560107325877
+          "marginOfSafety": -0.0968311990422154
         },
         "very_pessimistic": {
           "discountRate": 0.12,
@@ -652,11 +652,11 @@
           "earningsMultiplier": 0.8,
           "terminalValueShare": 0.5800460207811095,
           "valuePerShare": 13.36886017516653,
-          "marginOfSafety": -0.389549763691026
+          "marginOfSafety": -0.388991765303175
         }
       },
       "metrics": {
-        "股息率": "5.6%",
+        "股息率": "5.7%",
         "所有者收益率": "8.9%",
         "三年ROE": "16.5%",
         "护城河代理分": "68.9"
@@ -669,9 +669,9 @@
         "repairConditions": [],
         "failureSignals": [],
         "institutionReferences": [],
-        "currentPrice": 21.9,
+        "currentPrice": 21.88,
         "baseDcfValuePerShare": 27.88614190238491,
-        "baseDcfMargin": 0.2733398128942883,
+        "baseDcfMargin": 0.2745037432534236,
         "optimisticDcfValuePerShare": 36.17030099591678,
         "institutionReferencePrice": null,
         "institutionReferenceAboveOptimistic": false,
@@ -688,14 +688,14 @@
       "theme": "稳定现金流",
       "industry": "食品饮料",
       "weight": 0.025,
-      "price": 132.9,
-      "dailyReturn": 0.012725748685514127,
+      "price": 134.98,
+      "dailyReturn": 0.015650865312264672,
       "reason": "上一交易日已公布仓位",
       "moatReviewConfirmed": false,
       "humanMoatConfirmed": false,
       "distribution": {
-        "skewness": 0.9982852650663568,
-        "excessKurtosis": 3.059992976337611,
+        "skewness": 0.995988143955933,
+        "excessKurtosis": 3.047106884479006,
         "skewLabel": "右尾机会型",
         "kurtosisLabel": "高厚尾跳跃型",
         "observations": 252
@@ -744,7 +744,7 @@
           "earningsMultiplier": 1.1,
           "terminalValueShare": 0.7955512515886383,
           "valuePerShare": 255.6623630953339,
-          "marginOfSafety": 0.9237198126059736
+          "marginOfSafety": 0.8940758860226248
         },
         "optimistic": {
           "discountRate": 0.09,
@@ -753,7 +753,7 @@
           "earningsMultiplier": 1.05,
           "terminalValueShare": 0.7491645686751457,
           "valuePerShare": 190.3455061884088,
-          "marginOfSafety": 0.4322460962257997
+          "marginOfSafety": 0.410175627414497
         },
         "base": {
           "discountRate": 0.1,
@@ -762,7 +762,7 @@
           "earningsMultiplier": 1.0,
           "terminalValueShare": 0.7046832515657074,
           "valuePerShare": 147.67862993152036,
-          "marginOfSafety": 0.1112011281528995
+          "marginOfSafety": 0.0940778628798368
         },
         "cautious": {
           "discountRate": 0.11,
@@ -771,7 +771,7 @@
           "earningsMultiplier": 0.9,
           "terminalValueShare": 0.6503538413800464,
           "valuePerShare": 105.83247553450458,
-          "marginOfSafety": -0.2036683556470686
+          "marginOfSafety": -0.2159395796821411
         },
         "very_pessimistic": {
           "discountRate": 0.12,
@@ -780,12 +780,12 @@
           "earningsMultiplier": 0.8,
           "terminalValueShare": 0.5800460207811093,
           "valuePerShare": 72.90857106999539,
-          "marginOfSafety": -0.4514027759970249
+          "marginOfSafety": -0.459856489331787
         }
       },
       "metrics": {
-        "股息率": "4.6%",
-        "所有者收益率": "7.5%",
+        "股息率": "4.5%",
+        "所有者收益率": "7.4%",
         "三年ROE": "35.2%",
         "护城河代理分": "69.2"
       },
@@ -797,9 +797,9 @@
         "repairConditions": [],
         "failureSignals": [],
         "institutionReferences": [],
-        "currentPrice": 132.9,
+        "currentPrice": 134.98,
         "baseDcfValuePerShare": 147.67862993152036,
-        "baseDcfMargin": 0.1112011281528995,
+        "baseDcfMargin": 0.0940778628798368,
         "optimisticDcfValuePerShare": 190.3455061884088,
         "institutionReferencePrice": null,
         "institutionReferenceAboveOptimistic": false,
@@ -816,14 +816,14 @@
       "theme": "稳定现金流",
       "industry": "美容护理",
       "weight": 0.025,
-      "price": 47.4,
-      "dailyReturn": -0.009404388714733591,
+      "price": 47.2,
+      "dailyReturn": -0.00421940928270037,
       "reason": "上一交易日已公布仓位",
       "moatReviewConfirmed": false,
       "humanMoatConfirmed": false,
       "distribution": {
-        "skewness": 0.5419272393204471,
-        "excessKurtosis": 3.9830637346381748,
+        "skewness": 0.5381897718060573,
+        "excessKurtosis": 3.999403276747188,
         "skewLabel": "右尾机会型",
         "kurtosisLabel": "高厚尾跳跃型",
         "observations": 252
@@ -872,7 +872,7 @@
           "earningsMultiplier": 1.1,
           "terminalValueShare": 0.7955512515886384,
           "valuePerShare": 103.55155613330804,
-          "marginOfSafety": 1.184631985934769
+          "marginOfSafety": 1.1938889011294074
         },
         "optimistic": {
           "discountRate": 0.09,
@@ -881,7 +881,7 @@
           "earningsMultiplier": 1.05,
           "terminalValueShare": 0.7491645686751456,
           "valuePerShare": 79.0328633128554,
-          "marginOfSafety": 0.6673599855032786
+          "marginOfSafety": 0.6744250701876142
         },
         "base": {
           "discountRate": 0.1,
@@ -890,7 +890,7 @@
           "earningsMultiplier": 1.0,
           "terminalValueShare": 0.7046832515657075,
           "valuePerShare": 63.016537940040365,
-          "marginOfSafety": 0.3294628257392482
+          "marginOfSafety": 0.3350961427974652
         },
         "cautious": {
           "discountRate": 0.11,
@@ -899,7 +899,7 @@
           "earningsMultiplier": 0.9,
           "terminalValueShare": 0.6503538413800464,
           "valuePerShare": 47.308295780750505,
-          "marginOfSafety": -0.0019346881698205
+          "marginOfSafety": 0.0022944021345445
         },
         "very_pessimistic": {
           "discountRate": 0.12,
@@ -908,12 +908,12 @@
           "earningsMultiplier": 0.8,
           "terminalValueShare": 0.5800460207811095,
           "valuePerShare": 34.94929477790765,
-          "marginOfSafety": -0.2626731059513153
+          "marginOfSafety": -0.259548839451109
         }
       },
       "metrics": {
         "股息率": "4.2%",
-        "所有者收益率": "7.9%",
+        "所有者收益率": "8.0%",
         "三年ROE": "27.4%",
         "护城河代理分": "96.0"
       },
@@ -925,9 +925,9 @@
         "repairConditions": [],
         "failureSignals": [],
         "institutionReferences": [],
-        "currentPrice": 47.4,
+        "currentPrice": 47.2,
         "baseDcfValuePerShare": 63.016537940040365,
-        "baseDcfMargin": 0.3294628257392482,
+        "baseDcfMargin": 0.3350961427974652,
         "optimisticDcfValuePerShare": 79.0328633128554,
         "institutionReferencePrice": null,
         "institutionReferenceAboveOptimistic": false,
@@ -946,15 +946,15 @@
       "theme": "稳定现金流",
       "industry": "医药生物",
       "weight": 0.0499999999999999,
-      "price": 178.5,
-      "dailyReturn": -0.019230769230769273,
+      "price": 178.68,
+      "dailyReturn": 0.0010084033613446675,
       "reason": "基准DCF略高于当前价格，但乐观情景仍有估值支撑；保留原仓位、暂停加仓，不因一天溢价直接替换。",
       "moatReviewConfirmed": false,
       "humanMoatConfirmed": false,
       "distribution": {
-        "skewness": 0.5052564544656634,
-        "excessKurtosis": 0.07981201451030229,
-        "skewLabel": "右尾机会型",
+        "skewness": 0.49991735853250663,
+        "excessKurtosis": 0.07999841305526534,
+        "skewLabel": "近对称分布",
         "kurtosisLabel": "常态尾部",
         "observations": 252
       },
@@ -998,7 +998,7 @@
         "radar": {
           "pendingAlertCount": 1,
           "highAlertCount": 0,
-          "latestAlertDate": "2026-11-30",
+          "latestAlertDate": "2026-12-01",
           "latestAlertTitle": "护城河定期复核已于 2026-10-31 到期",
           "latestAlertSource": "REVIEW_CALENDAR"
         }
@@ -1011,7 +1011,7 @@
           "earningsMultiplier": 1.1,
           "terminalValueShare": 0.7955512515886383,
           "valuePerShare": 249.07636241789223,
-          "marginOfSafety": 0.395385783853738
+          "marginOfSafety": 0.393980089645692
         },
         "optimistic": {
           "discountRate": 0.09,
@@ -1020,7 +1020,7 @@
           "earningsMultiplier": 1.05,
           "terminalValueShare": 0.7491645686751457,
           "valuePerShare": 187.24603435441713,
-          "marginOfSafety": 0.0489973913412724
+          "marginOfSafety": 0.0479406444728964
         },
         "base": {
           "discountRate": 0.1,
@@ -1029,7 +1029,7 @@
           "earningsMultiplier": 1.0,
           "terminalValueShare": 0.7046832515657074,
           "valuePerShare": 146.85666044185507,
-          "marginOfSafety": -0.1772736109699996
+          "marginOfSafety": -0.1781024152571353
         },
         "cautious": {
           "discountRate": 0.11,
@@ -1038,7 +1038,7 @@
           "earningsMultiplier": 0.9,
           "terminalValueShare": 0.6503538413800465,
           "valuePerShare": 107.24419932405752,
-          "marginOfSafety": -0.3991921606495376
+          "marginOfSafety": -0.399797406961845
         },
         "very_pessimistic": {
           "discountRate": 0.12,
@@ -1047,7 +1047,7 @@
           "earningsMultiplier": 0.8,
           "terminalValueShare": 0.5800460207811095,
           "valuePerShare": 76.07773004535457,
-          "marginOfSafety": -0.5737942294377896
+          "marginOfSafety": -0.5742235838070597
         }
       },
       "metrics": {
@@ -1108,9 +1108,9 @@
         ],
         "disclaimer": "这是模型辅助研究，不是自动买卖信号；公开机构参考待补充，当前以装机、续购、海外合规和现金流供人工判断。",
         "disclaimerEn": "This is a model research aid, not an automatic trading signal; institution references are pending, so human review should focus on installations, renewals, overseas compliance and cash flow.",
-        "currentPrice": 178.5,
+        "currentPrice": 178.68,
         "baseDcfValuePerShare": 146.85666044185507,
-        "baseDcfMargin": -0.1772736109699996,
+        "baseDcfMargin": -0.1781024152571353,
         "optimisticDcfValuePerShare": 187.24603435441713,
         "institutionReferencePrice": 213.0,
         "institutionReferenceAboveOptimistic": true,
@@ -1125,14 +1125,14 @@
       "theme": "稳定现金流",
       "industry": "建筑材料",
       "weight": 0.1,
-      "price": 14.91,
-      "dailyReturn": -0.0026755852842809125,
+      "price": 15.42,
+      "dailyReturn": 0.03420523138832987,
       "reason": "人工研究决定：房地产下行暴露尚未充分缓解，主动将北新建材由15%降至10%，释放的5%保留为现金；这不是护城河失效或自动清仓。",
       "moatReviewConfirmed": false,
       "humanMoatConfirmed": false,
       "distribution": {
-        "skewness": 0.036628361950721784,
-        "excessKurtosis": 1.3750126053244447,
+        "skewness": 0.028315784040020456,
+        "excessKurtosis": 1.3257479676691721,
         "skewLabel": "近对称分布",
         "kurtosisLabel": "厚尾波动型",
         "observations": 252
@@ -1177,7 +1177,7 @@
         "radar": {
           "pendingAlertCount": 3,
           "highAlertCount": 0,
-          "latestAlertDate": "2026-11-30",
+          "latestAlertDate": "2026-12-01",
           "latestAlertTitle": "护城河定期复核已于 2026-10-31 到期",
           "latestAlertSource": "REVIEW_CALENDAR"
         }
@@ -1190,7 +1190,7 @@
           "earningsMultiplier": 1.1,
           "terminalValueShare": 0.7955512515886383,
           "valuePerShare": 50.61146543628283,
-          "marginOfSafety": 2.3944644826480768
+          "marginOfSafety": 2.2821962020935684
         },
         "optimistic": {
           "discountRate": 0.09,
@@ -1199,7 +1199,7 @@
           "earningsMultiplier": 1.05,
           "terminalValueShare": 0.7491645686751457,
           "valuePerShare": 37.40461894597544,
-          "marginOfSafety": 1.508693423606669
+          "marginOfSafety": 1.425721073020456
         },
         "base": {
           "discountRate": 0.1,
@@ -1208,7 +1208,7 @@
           "earningsMultiplier": 1.0,
           "terminalValueShare": 0.7046832515657075,
           "valuePerShare": 28.777521568209185,
-          "marginOfSafety": 0.9300819294573563
+          "marginOfSafety": 0.8662465349033195
         },
         "cautious": {
           "discountRate": 0.11,
@@ -1217,7 +1217,7 @@
           "earningsMultiplier": 0.9,
           "terminalValueShare": 0.6503538413800464,
           "valuePerShare": 20.31637136132448,
-          "marginOfSafety": 0.3626003595791065
+          "marginOfSafety": 0.3175338107214318
         },
         "very_pessimistic": {
           "discountRate": 0.12,
@@ -1226,12 +1226,12 @@
           "earningsMultiplier": 0.8,
           "terminalValueShare": 0.5800460207811095,
           "valuePerShare": 13.65926976894492,
-          "marginOfSafety": -0.0838853273678793
+          "marginOfSafety": -0.1141848398868405
         }
       },
       "metrics": {
-        "股息率": "5.8%",
-        "所有者收益率": "13.6%",
+        "股息率": "5.6%",
+        "所有者收益率": "13.1%",
         "三年ROE": "14.2%",
         "护城河代理分": "67.6"
       },
@@ -1287,9 +1287,9 @@
         ],
         "disclaimer": "这是模型辅助研究，不是自动买卖信号；北新建材的高DCF安全边际不能替代人工判断房地产周期风险。",
         "disclaimerEn": "This is a model research aid, not an automatic trading signal; BNBM's wide DCF margin cannot replace human judgment on property-cycle risk.",
-        "currentPrice": 14.91,
+        "currentPrice": 15.42,
         "baseDcfValuePerShare": 28.777521568209185,
-        "baseDcfMargin": 0.9300819294573563,
+        "baseDcfMargin": 0.8662465349033195,
         "optimisticDcfValuePerShare": 37.40461894597544,
         "institutionReferencePrice": 30.6,
         "institutionReferenceAboveOptimistic": false,
@@ -1304,14 +1304,14 @@
       "theme": "稳定现金流",
       "industry": "家用电器",
       "weight": 0.025,
-      "price": 40.0,
-      "dailyReturn": -0.006458022851465461,
+      "price": 40.12,
+      "dailyReturn": 0.0029999999999998916,
       "reason": "上一交易日锚仓保留：基本面、基准DCF和护城河代理没有硬性退出条件，避免因每日评分波动频繁换仓。",
       "moatReviewConfirmed": false,
       "humanMoatConfirmed": false,
       "distribution": {
-        "skewness": -0.16138796570060704,
-        "excessKurtosis": 4.7549973458607235,
+        "skewness": -0.17321151289439157,
+        "excessKurtosis": 4.805522103509,
         "skewLabel": "近对称分布",
         "kurtosisLabel": "高厚尾跳跃型",
         "observations": 252
@@ -1356,7 +1356,7 @@
         "radar": {
           "pendingAlertCount": 2,
           "highAlertCount": 0,
-          "latestAlertDate": "2026-11-30",
+          "latestAlertDate": "2026-12-01",
           "latestAlertTitle": "护城河定期复核已于 2026-10-31 到期",
           "latestAlertSource": "REVIEW_CALENDAR"
         }
@@ -1369,7 +1369,7 @@
           "earningsMultiplier": 1.1,
           "terminalValueShare": 0.7955512515886384,
           "valuePerShare": 147.45059682576564,
-          "marginOfSafety": 2.686264920644141
+          "marginOfSafety": 2.6752392030350363
         },
         "optimistic": {
           "discountRate": 0.09,
@@ -1378,7 +1378,7 @@
           "earningsMultiplier": 1.05,
           "terminalValueShare": 0.7491645686751456,
           "valuePerShare": 109.80003832475822,
-          "marginOfSafety": 1.7450009581189554
+          "marginOfSafety": 1.7367905863598758
         },
         "base": {
           "discountRate": 0.1,
@@ -1387,7 +1387,7 @@
           "earningsMultiplier": 1.0,
           "terminalValueShare": 0.7046832515657075,
           "valuePerShare": 85.20559522633499,
-          "marginOfSafety": 1.130139880658375
+          "marginOfSafety": 1.1237685749335742
         },
         "cautious": {
           "discountRate": 0.11,
@@ -1396,7 +1396,7 @@
           "earningsMultiplier": 0.9,
           "terminalValueShare": 0.6503538413800464,
           "valuePerShare": 61.08424036058996,
-          "marginOfSafety": 0.527106009014749
+          "marginOfSafety": 0.5225383938332493
         },
         "very_pessimistic": {
           "discountRate": 0.12,
@@ -1405,7 +1405,7 @@
           "earningsMultiplier": 0.8,
           "terminalValueShare": 0.5800460207811095,
           "valuePerShare": 42.10593292474707,
-          "marginOfSafety": 0.0526483231186767
+          "marginOfSafety": 0.0494998236477337
         }
       },
       "metrics": {
@@ -1466,9 +1466,9 @@
         ],
         "disclaimer": "这是模型辅助研究，不是自动买卖信号；公开机构参考待补充，当前以渠道、现金转化和多元化回报供人工判断。",
         "disclaimerEn": "This is a model research aid, not an automatic trading signal; institution references are pending, so human review should focus on channels, cash conversion and diversification returns.",
-        "currentPrice": 40.0,
+        "currentPrice": 40.12,
         "baseDcfValuePerShare": 85.20559522633499,
-        "baseDcfMargin": 1.130139880658375,
+        "baseDcfMargin": 1.1237685749335742,
         "optimisticDcfValuePerShare": 109.80003832475822,
         "institutionReferencePrice": 54.1,
         "institutionReferenceAboveOptimistic": false,
@@ -1483,14 +1483,14 @@
       "theme": "稳定现金流",
       "industry": "美容护理",
       "weight": 0.025,
-      "price": 47.4,
-      "dailyReturn": -0.009404388714733591,
+      "price": 47.2,
+      "dailyReturn": -0.00421940928270037,
       "reason": "上一交易日锚仓保留：基本面、基准DCF和护城河代理没有硬性退出条件，避免因每日评分波动频繁换仓。",
       "moatReviewConfirmed": false,
       "humanMoatConfirmed": false,
       "distribution": {
-        "skewness": 0.5419272393204471,
-        "excessKurtosis": 3.9830637346381748,
+        "skewness": 0.5381897718060573,
+        "excessKurtosis": 3.999403276747188,
         "skewLabel": "右尾机会型",
         "kurtosisLabel": "高厚尾跳跃型",
         "observations": 252
@@ -1539,7 +1539,7 @@
           "earningsMultiplier": 1.1,
           "terminalValueShare": 0.7955512515886384,
           "valuePerShare": 103.55155613330804,
-          "marginOfSafety": 1.184631985934769
+          "marginOfSafety": 1.1938889011294074
         },
         "optimistic": {
           "discountRate": 0.09,
@@ -1548,7 +1548,7 @@
           "earningsMultiplier": 1.05,
           "terminalValueShare": 0.7491645686751456,
           "valuePerShare": 79.0328633128554,
-          "marginOfSafety": 0.6673599855032786
+          "marginOfSafety": 0.6744250701876142
         },
         "base": {
           "discountRate": 0.1,
@@ -1557,7 +1557,7 @@
           "earningsMultiplier": 1.0,
           "terminalValueShare": 0.7046832515657075,
           "valuePerShare": 63.016537940040365,
-          "marginOfSafety": 0.3294628257392482
+          "marginOfSafety": 0.3350961427974652
         },
         "cautious": {
           "discountRate": 0.11,
@@ -1566,7 +1566,7 @@
           "earningsMultiplier": 0.9,
           "terminalValueShare": 0.6503538413800464,
           "valuePerShare": 47.308295780750505,
-          "marginOfSafety": -0.0019346881698205
+          "marginOfSafety": 0.0022944021345445
         },
         "very_pessimistic": {
           "discountRate": 0.12,
@@ -1575,12 +1575,12 @@
           "earningsMultiplier": 0.8,
           "terminalValueShare": 0.5800460207811095,
           "valuePerShare": 34.94929477790765,
-          "marginOfSafety": -0.2626731059513153
+          "marginOfSafety": -0.259548839451109
         }
       },
       "metrics": {
         "股息率": "4.2%",
-        "所有者收益率": "7.9%",
+        "所有者收益率": "8.0%",
         "三年ROE": "27.4%",
         "护城河代理分": "96.0"
       },
@@ -1592,9 +1592,9 @@
         "repairConditions": [],
         "failureSignals": [],
         "institutionReferences": [],
-        "currentPrice": 47.4,
+        "currentPrice": 47.2,
         "baseDcfValuePerShare": 63.016537940040365,
-        "baseDcfMargin": 0.3294628257392482,
+        "baseDcfMargin": 0.3350961427974652,
         "optimisticDcfValuePerShare": 79.0328633128554,
         "institutionReferencePrice": null,
         "institutionReferenceAboveOptimistic": false,
@@ -1611,14 +1611,14 @@
       "theme": "稳定现金流",
       "industry": "食品饮料",
       "weight": 0.025,
-      "price": 132.9,
-      "dailyReturn": 0.012725748685514127,
+      "price": 134.98,
+      "dailyReturn": 0.015650865312264672,
       "reason": "上一交易日锚仓保留：基本面、基准DCF和护城河代理没有硬性退出条件，避免因每日评分波动频繁换仓。",
       "moatReviewConfirmed": false,
       "humanMoatConfirmed": false,
       "distribution": {
-        "skewness": 0.9982852650663568,
-        "excessKurtosis": 3.059992976337611,
+        "skewness": 0.995988143955933,
+        "excessKurtosis": 3.047106884479006,
         "skewLabel": "右尾机会型",
         "kurtosisLabel": "高厚尾跳跃型",
         "observations": 252
@@ -1667,7 +1667,7 @@
           "earningsMultiplier": 1.1,
           "terminalValueShare": 0.7955512515886383,
           "valuePerShare": 255.6623630953339,
-          "marginOfSafety": 0.9237198126059736
+          "marginOfSafety": 0.8940758860226248
         },
         "optimistic": {
           "discountRate": 0.09,
@@ -1676,7 +1676,7 @@
           "earningsMultiplier": 1.05,
           "terminalValueShare": 0.7491645686751457,
           "valuePerShare": 190.3455061884088,
-          "marginOfSafety": 0.4322460962257997
+          "marginOfSafety": 0.410175627414497
         },
         "base": {
           "discountRate": 0.1,
@@ -1685,7 +1685,7 @@
           "earningsMultiplier": 1.0,
           "terminalValueShare": 0.7046832515657074,
           "valuePerShare": 147.67862993152036,
-          "marginOfSafety": 0.1112011281528995
+          "marginOfSafety": 0.0940778628798368
         },
         "cautious": {
           "discountRate": 0.11,
@@ -1694,7 +1694,7 @@
           "earningsMultiplier": 0.9,
           "terminalValueShare": 0.6503538413800464,
           "valuePerShare": 105.83247553450458,
-          "marginOfSafety": -0.2036683556470686
+          "marginOfSafety": -0.2159395796821411
         },
         "very_pessimistic": {
           "discountRate": 0.12,
@@ -1703,12 +1703,12 @@
           "earningsMultiplier": 0.8,
           "terminalValueShare": 0.5800460207811093,
           "valuePerShare": 72.90857106999539,
-          "marginOfSafety": -0.4514027759970249
+          "marginOfSafety": -0.459856489331787
         }
       },
       "metrics": {
-        "股息率": "4.6%",
-        "所有者收益率": "7.5%",
+        "股息率": "4.5%",
+        "所有者收益率": "7.4%",
         "三年ROE": "35.2%",
         "护城河代理分": "69.2"
       },
@@ -1720,9 +1720,9 @@
         "repairConditions": [],
         "failureSignals": [],
         "institutionReferences": [],
-        "currentPrice": 132.9,
+        "currentPrice": 134.98,
         "baseDcfValuePerShare": 147.67862993152036,
-        "baseDcfMargin": 0.1112011281528995,
+        "baseDcfMargin": 0.0940778628798368,
         "optimisticDcfValuePerShare": 190.3455061884088,
         "institutionReferencePrice": null,
         "institutionReferenceAboveOptimistic": false,
@@ -1739,14 +1739,14 @@
       "theme": "稳定现金流",
       "industry": "家用电器",
       "weight": 0.025,
-      "price": 21.9,
-      "dailyReturn": -0.006802721088435493,
+      "price": 21.88,
+      "dailyReturn": -0.0009132420091324533,
       "reason": "上一交易日锚仓保留：基本面、基准DCF和护城河代理没有硬性退出条件，避免因每日评分波动频繁换仓。",
       "moatReviewConfirmed": false,
       "humanMoatConfirmed": false,
       "distribution": {
-        "skewness": 0.3167517354471459,
-        "excessKurtosis": 1.7333263285036162,
+        "skewness": 0.3105594409031527,
+        "excessKurtosis": 1.7555869292016038,
         "skewLabel": "近对称分布",
         "kurtosisLabel": "厚尾波动型",
         "observations": 252
@@ -1795,7 +1795,7 @@
           "earningsMultiplier": 1.1,
           "terminalValueShare": 0.7955512515886384,
           "valuePerShare": 48.85215824856872,
-          "marginOfSafety": 1.2306921574688916
+          "marginOfSafety": 1.2327311813788264
         },
         "optimistic": {
           "discountRate": 0.09,
@@ -1804,7 +1804,7 @@
           "earningsMultiplier": 1.05,
           "terminalValueShare": 0.7491645686751457,
           "valuePerShare": 36.17030099591678,
-          "marginOfSafety": 0.651611917621771
+          "marginOfSafety": 0.6531216177292862
         },
         "base": {
           "discountRate": 0.1,
@@ -1813,7 +1813,7 @@
           "earningsMultiplier": 1.0,
           "terminalValueShare": 0.7046832515657074,
           "valuePerShare": 27.88614190238491,
-          "marginOfSafety": 0.2733398128942883
+          "marginOfSafety": 0.2745037432534236
         },
         "cautious": {
           "discountRate": 0.11,
@@ -1822,7 +1822,7 @@
           "earningsMultiplier": 0.9,
           "terminalValueShare": 0.6503538413800465,
           "valuePerShare": 19.761333364956325,
-          "marginOfSafety": -0.0976560107325877
+          "marginOfSafety": -0.0968311990422154
         },
         "very_pessimistic": {
           "discountRate": 0.12,
@@ -1831,11 +1831,11 @@
           "earningsMultiplier": 0.8,
           "terminalValueShare": 0.5800460207811095,
           "valuePerShare": 13.36886017516653,
-          "marginOfSafety": -0.389549763691026
+          "marginOfSafety": -0.388991765303175
         }
       },
       "metrics": {
-        "股息率": "5.6%",
+        "股息率": "5.7%",
         "所有者收益率": "8.9%",
         "三年ROE": "16.5%",
         "护城河代理分": "68.9"
@@ -1848,9 +1848,9 @@
         "repairConditions": [],
         "failureSignals": [],
         "institutionReferences": [],
-        "currentPrice": 21.9,
+        "currentPrice": 21.88,
         "baseDcfValuePerShare": 27.88614190238491,
-        "baseDcfMargin": 0.2733398128942883,
+        "baseDcfMargin": 0.2745037432534236,
         "optimisticDcfValuePerShare": 36.17030099591678,
         "institutionReferencePrice": null,
         "institutionReferenceAboveOptimistic": false,
@@ -1865,23 +1865,23 @@
     "totalCount": 6,
     "confirmedWeight": 0,
     "grayWeight": 0.24999999999999992,
-    "modelDailyReturn": -0.0014775815891945,
+    "modelDailyReturn": 0.003808898657411,
     "confirmedDailyReturn": null,
-    "grayDailyReturn": -0.0014775815891945635,
+    "grayDailyReturn": 0.003808898657411014,
     "note": "护城河确认可由人工或AI完成，但必须引用当前有效的一手证据并留下审核记录；它是新未来种子仓的硬门槛，既有未确认未来仓在限期内冻结加仓和晋级，逾期后按阶梯退出。"
   },
   "allocationChange": {
     "changed": false,
-    "activeAsOf": "2026-11-27",
-    "nextAsOf": "2026-12-01",
+    "activeAsOf": "2026-11-30",
+    "nextAsOf": "2026-12-02",
     "effectiveLabel": "下一交易日开盘后生效",
     "marketContext": "本轮没有使用宏观大环境择时信号；变化只由个股筛选/证据状态、锚仓继承纪律、经济因子分散和现金预算约束驱动。",
     "changes": [],
     "valuationWarnings": []
   },
   "moatRadar": {
-    "asOf": "2026-11-30",
-    "checkedAt": "2026-11-30T09:22:23-05:00",
+    "asOf": "2026-12-01",
+    "checkedAt": "2026-12-01T14:34:16-05:00",
     "financialStatus": "OK",
     "pendingAlerts": 16,
     "highAlerts": 0,
@@ -1889,28 +1889,28 @@
     "note": "财报与复核期限命中会生成有截止日的人工复核事件；高优先级逾期在连续确认后逐档降低风险预算"
   },
   "distributionSummary": {
-    "skewness": 0.18229103143143358,
-    "excessKurtosis": 0.5995359471716446,
+    "skewness": 0.1665931669002391,
+    "excessKurtosis": 0.5761084217797645,
     "skewLabel": "近对称分布",
     "kurtosisLabel": "常态尾部",
     "observations": 252,
-    "periodStart": "2025-11-17",
-    "periodEnd": "2026-11-30",
+    "periodStart": "2025-11-18",
+    "periodEnd": "2026-12-01",
     "method": "当日生效仓位的近252个共同交易日；偏度描述方向，峰度为超额峰度并描述极端波动频率"
   },
   "performanceMetrics": {
-    "sharpe": 0.9506631081018455,
-    "smartSharpe": 0.9631428439461871,
-    "observations": 88,
+    "sharpe": 1.0576278528154759,
+    "smartSharpe": 1.0562507316994174,
+    "observations": 89,
     "periodStart": "2026-07-16",
-    "periodEnd": "2026-11-30",
+    "periodEnd": "2026-12-01",
     "annualRiskFreeRate": 0.0,
     "annualizationFactor": 252,
     "status": "OK",
     "minimumObservations": 30,
     "method": "标准Sharpe=(日均超额收益/日收益标准差)×√252；Smart Sharpe再按偏度与超额峰度修正",
-    "skewness": 0.7235344203528136,
-    "excessKurtosis": 2.695728256353298
+    "skewness": 0.7056649690877936,
+    "excessKurtosis": 2.6967965682981334
   },
   "dividendSummary": {
     "cumulativeCash": 0.0054578551785653,
@@ -2631,6 +2631,14 @@
       "priceCoverage": 0.2499999999999999,
       "cashDividendReturn": 0.0,
       "stockDividendReturn": 0.0
+    },
+    {
+      "date": "2026-12-01",
+      "nav": 1.0343366088866417,
+      "dailyReturn": 0.003808898657411,
+      "priceCoverage": 0.2499999999999999,
+      "cashDividendReturn": 0.0,
+      "stockDividendReturn": 0.0
     }
   ],
   "benchmark": {
@@ -2641,7 +2649,7 @@
     "basisEn": "CSI 300 raw close proxy, excluding index dividends; normalized to 1 on the same recorded dates",
     "status": "OK",
     "startDate": "2026-07-15",
-    "endDate": "2026-11-30",
+    "endDate": "2026-12-01",
     "history": [
       {
         "date": "2026-07-15",
@@ -3087,6 +3095,11 @@
         "date": "2026-11-30",
         "nav": 0.8595160407111014,
         "dailyReturn": 0.012614273366109874
+      },
+      {
+        "date": "2026-12-01",
+        "nav": 0.8528207922866272,
+        "dailyReturn": -0.007789556107568485
       }
     ]
   },
