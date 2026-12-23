@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-12-21",
+  "snapshot_date": "2026-12-22",
   "securities_scanned": 5575,
   "financial_reviewed": 200,
   "financial_complete": 200,
@@ -8,9 +8,9 @@
   "dcf_valuations_generated": 200,
   "moat_registry_records": 10,
   "forward_nav_start_date": "2026-07-15",
-  "forward_nav_end_date": "2026-12-21",
+  "forward_nav_end_date": "2026-12-22",
   "radar_health_available": true,
-  "radar_health_as_of": "2026-12-21",
+  "radar_health_as_of": "2026-12-22",
   "screening_funnel": {
     "scanned": 5575,
     "financial_reviewed_and_valuation_ready": 200,
